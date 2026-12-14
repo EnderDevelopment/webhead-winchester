@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "powerbornebalance",
+  "version": "1.0.0",
+  "name": "Powerborne Balance",
+  "description": "Immersive boss interactions and balance tweaks for superpower-style gameplay.",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.powerbornebalance.PowerborneBalanceMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
